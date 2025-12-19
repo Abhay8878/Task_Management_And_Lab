@@ -1,7 +1,7 @@
 const fs = require("fs");
 const readline = require("readline");
  
-const DATA_FILE = "tasks.json";
+const DATA_FILE = __dirname +"/Task_Managaement_and_Lab"  +"tasks.json";
 const PRIORITY_ORDER = { low: 1, medium: 2, high: 3 };
 
 const rl = readline.createInterface({
